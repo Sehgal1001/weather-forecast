@@ -5,7 +5,7 @@
   <br/>
   Get real-time weather updates, explore upcoming forecasts, and experience dynamic weather animations.
   <br/><br/>
-  <a href="https://weather-forecast-omega-dusky.vercel.app/"><strong>🌐 Live Demo</strong></a>
+  <a href="https://sehgal1001.github.io/weather-forecast/"><strong>🌐 Live Demo</strong></a>
   &nbsp; | &nbsp;
   <a href="https://github.com/Sehgal1001/weather-forecast"><strong>📂 GitHub Repository</strong></a>
 </p>
@@ -46,7 +46,7 @@ One of its key features is its **dynamic weather background**, which changes acc
 | OpenWeatherMap API | Real-time weather and forecast data |
 | OpenStreetMap Nominatim | Location search and autocomplete |
 | PWA | Installable application support |
-| Vercel | Deployment and hosting |
+| GitHub Pages | Deployment and hosting |
 
 ## ⚙️ How It Works
 
@@ -63,21 +63,21 @@ One of its key features is its **dynamic weather background**, which changes acc
 weather-forecast/
 │
 ├── index.html          # Main application page
-├── style.css           # Styling and responsive design
-├── script.js           # JavaScript functionality and API calls
+├── style.css          # Styling and responsive design
+├── script.js          # JavaScript functionality and API calls
 │
-├── manifest.json       # PWA configuration
-├── service-worker.js   # Service worker
+├── manifest.json      # PWA configuration
+├── service-worker.js  # Service worker
 │
-├── clear.mp4           # Clear weather background
-├── clouds.mp4          # Cloudy weather background
-├── rain.mp4            # Rainy weather background
-├── snow.mp4            # Snowy weather background
-├── mist.mp4            # Misty weather background
-├── default.mp4         # Default background video
+├── clear.mp4         # Clear weather background
+├── clouds.mp4        # Cloudy weather background
+├── rain.mp4          # Rainy weather background
+├── snow.mp4          # Snowy weather background
+├── mist.mp4          # Misty weather background
+├── default.mp4       # Default background video
 │
-├── icon-192.png        # PWA application icon
-└── icon-512.png        # PWA application icon
+├── icon-192.png      # PWA application icon
+└── icon-512.png      # PWA application icon
 ```
 
 ## 🚀 Getting Started
@@ -127,7 +127,7 @@ This project uses:
 <p align="center">
   **Experience WeatherNow**
   <br/><br/>
-  <a href="https://weather-forecast-omega-dusky.vercel.app/">
+  <a href="https://sehgal1001.github.io/weather-forecast/">
     🚀 OPEN LIVE WEATHER APPLICATION
   </a>
 </p>
@@ -144,7 +144,7 @@ Building this project helped me strengthen my understanding of:
 - Responsive web design using Bootstrap.
 - Managing dynamic video backgrounds.
 - Progressive Web Application (PWA) fundamentals.
-- Deploying web applications using Vercel.
+- Deploying web applications using GitHub Pages.
 
 ## 👨‍💻 Developer
 
