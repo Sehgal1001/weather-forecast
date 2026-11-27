@@ -4,7 +4,7 @@
 
 // ---------------- API KEY ----------------
 // Replace with your NEW API key after regenerating it.
-const apiKey = "YOUR_NEW_OPENWEATHER_API_KEY";
+const apiKey = "5656fdc23b4678ebaf29e81bad4917e2";
 
 const WEATHER_CACHE_DURATION = 5 * 60 * 1000; // 5 minutes
 const SEARCH_DEBOUNCE_DELAY = 500;
